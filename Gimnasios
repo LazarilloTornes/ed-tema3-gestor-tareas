@@ -1,21 +1,32 @@
 Gimansio tipo [Fantasma][]
---> Lider: Raulillo
---> Descripción: mucho aura
---> Combate Doble
-Gimnasio tipo [Bicho]:
--->Lider: 
---> Descripción: La Voz del Otro Mundo
---> Equipo de Gimnasio
---> Araquanid
---> Golisopod
---> Ribombe
---> Volcarona
---> Scizor
---> Equipo de Alto mando
+  --> Lider: Raulillo
+  --> Descripción: mucho aura
+  --> Combate Doble
+ <--Equipo de Gimnasio-->
+<--Equipo de Alto Mando-->
+
+
+Gimnasio tipo [Bicho][Agua]:
+  -->Lider: 
+  --> Descripción: La Voz del Otro Mundo
+  <--Equipo de Gimnasio-->
+  --> Araquanid
+  --> Golisopod
+  --> Ribombe
+  --> Volcarona
+  --> Scizor
+  <--Equipo de Alto Mando-->
+
+
 Gimnasio tipo [Fuego][Hada]
--->Lider: Timmy
---> Descripción: 
---> Combate Doble
+  -->Lider: Timmy
+  --> Descripción: 
+  --> Combate Doble
+
+
 Gimnasio tipo [Roca][Tierra]
---> 
---> Combate Individual
+  --> Lider: Raulillo
+  --> Descripción: mucho aura
+  --> Combate Individual
+<--Equipo de Gimnasio-->
+<--Equipo de Alto Mando-->
